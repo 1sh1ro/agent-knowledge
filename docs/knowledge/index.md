@@ -27,6 +27,7 @@ title: 知识库
 | [Memory 系统](./agent-architecture/memory.md) | 短期/长期记忆 | ⭐⭐ |
 | [Tool Use](./agent-architecture/tools.md) | 工具调用机制 | ⭐⭐ |
 | [Multi-Agent](./agent-architecture/multi-agent.md) | 多智能体协作 | ⭐⭐⭐ |
+| [Swarm 蜂群策略与 Context Tree](./agent-architecture/context-tree-swarm.md) | 并行探索的收益边界与上下文分叉 | ⭐⭐⭐ |
 
 ### 工程实践
 

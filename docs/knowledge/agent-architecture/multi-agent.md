@@ -39,3 +39,7 @@ title: Multi-Agent 系统
 
 2. **通信机制如何设计？**
    - 消息传递、共享状态、黑板模型
+
+## 延伸阅读
+
+- [Swarm 蜂群策略与 Context Tree](./context-tree-swarm.md)：多 Agent 并发的收益边界，以及 Context Fork / Context Tree 的替代思路
